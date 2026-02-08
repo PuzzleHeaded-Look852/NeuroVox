@@ -1,0 +1,14 @@
+# Python junk
+__pycache__/
+*.pyc
+venv/
+.env
+
+# NeuroVox Specific (Don't push patient data!)
+recordings/*
+!recordings/.gitkeep
+data/backups/*
+data/database.json
+
+# Mac OS junk
+.DS_Store
